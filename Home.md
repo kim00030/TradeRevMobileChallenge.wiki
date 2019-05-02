@@ -1,7 +1,7 @@
 # Development environment
 
-Android Studio version - 3.4
-Compiled SDK version - 28
+-Android Studio version - 3.4
+-Compiled SDK version - 28
 Minimum SDK - 21
 Target SDK - 28
 Build in androidx
