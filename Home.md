@@ -6,7 +6,7 @@
 
 * Build-in androidx
 
-#Major dependencies being used
+# Major dependencies being used
 
 * ViewModel & LiveData API ViewModel ,MVVM Architecture
 
