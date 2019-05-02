@@ -4,20 +4,20 @@
 
 * Minimum SDK - 21, Target SDK - 28
 
-* Build in androidx
+* Build-in androidx
 
-Major dependencies being used
+**Major dependencies being used**
 
-ViewModel & LiveData API ViewModel ,MVVM Architecture
+* ViewModel & LiveData API ViewModel ,MVVM Architecture
 
-Retrofit
+* Retrofit
 
-RXJava/Android
+* RXJava/Android
 
-Glide
+* Glide
 
-GSON converter for retrofit
+* GSON converter for retrofit
 
-Toasty
+* Toasty
 
-DataBind
+* DataBind
