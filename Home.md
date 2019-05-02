@@ -29,7 +29,7 @@
 * Testing file for running in espresso: src/androidTest/java/com.dan.traderevmobilechallenge/ExampleInstrumentedTest.java
 * How to use:
 1. For performance, if you test the app with an emulator turn off all drawing options in setting on your emulator.
- Go to setting-> Developer options-> find "Window animation scale", "Transition animation scale" and "Animator duration scale" then they should be turned **off** for running the app in espresso more smoothly. 
+ Go to setting-> Developer options-> find "Window animation scale", "Transition animation scale" and "Animator duration scale" then they should be turned **off** for running the app in espresso more smoothly.(that's optional if your testing device is having slowness behavior)
 
 2. Open file "ExampleInstrumentedTest.java" and you can run it for testing the app. I created the testing methods in the class with the comments.
  
