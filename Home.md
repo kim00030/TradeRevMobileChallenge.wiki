@@ -4,7 +4,7 @@
 
 * Minimum SDK - 21, Target SDK - 28
 
-* Build-in androidx
+* androidx
 
 # Major dependencies being used
 
