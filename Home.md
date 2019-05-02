@@ -8,7 +8,7 @@
 
 # Major dependencies being used
 
-* ViewModel & LiveData API ViewModel ,MVVM Architecture
+* ViewModel & LiveData API, MVVM Architecture
 
 * Retrofit
 
