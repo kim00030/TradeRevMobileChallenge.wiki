@@ -32,6 +32,6 @@ Shared element transition
 * espresso framework
 * Testing file for running in espresso: src/androidTest/java/com.dan.traderevmobilechallenge/ExampleInstrumentedTest.java
 * How to use:
-1. For performance, if you test the app with an emulator turn off all drawing options in setting.
+1. For performance, if you test the app with an emulator turn off all drawing options in setting on your emulator.
  Go to setting-> Developer options-> find "Window animation scale", "Transition animation scale" and "Animator duration scale" 
  
