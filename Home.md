@@ -29,5 +29,6 @@
 Shared element transition
 
 # Testing tool
-espresso framework
+* espresso framework
+* Testing file for running in espresso: in src/androidTest/java/com.dan.traderevmobilechallenge/ExampleInstrumentedTest.java
  
